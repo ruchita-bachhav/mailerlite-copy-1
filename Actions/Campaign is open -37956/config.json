@@ -1,0 +1,65 @@
+{
+  "ID": 37956,
+  "Name": "AA34018",
+  "Type_c": "InstantTrigger",
+  "Label_c": "Campaign is open",
+  "AppId_c": {
+    "ID": 2191,
+    "Name": "MailerLiteCopy"
+  },
+  "Description_c": "Triggers the automation when a campaign is opened",
+  "StepDescription_c": "Campaign open",
+  "Url_c": "",
+  "Method_c": "GET",
+  "IsTestAction_c": false,
+  "IsHidden_c": false,
+  "DelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "DelegateActionLabel_c": "",
+  "ResourceDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "RecordsContainerKey_c": "events",
+  "RecordIdentifierKey_c": "",
+  "Tag": null,
+  "HasDynamicFields_c": false,
+  "Entity_c": {
+    "ID": 5,
+    "Name": "Campaign"
+  },
+  "Operation_Type_c": null,
+  "Webhook_Description_c": "",
+  "KeepAsListKey_c": "",
+  "SupportsWebhookSubscription_c": true,
+  "Webhook_Event_c": "campaign.open",
+  "Record_NameKey_c": "",
+  "TestRecordDescription_c": "open campaign",
+  "PollingDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "WebhookUrlPasteLink_c": "",
+  "Order_c": null,
+  "ErrorOnDuplicateEntry_c": false,
+  "CreateDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "UpdateDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "SupportsPagination_c": false,
+  "HasCentralizedWebhook_c": false,
+  "CentralizedWebhookConfig_c": "",
+  "DeprecatedActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "IsSubsequentStepRequired_c": false,
+  "SupportsOutputFieldsFromResponse_c": false,
+  "RecordIdStorage_c": null
+}

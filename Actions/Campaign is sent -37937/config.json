@@ -1,0 +1,65 @@
+{
+  "ID": 37937,
+  "Name": "AA33999",
+  "Type_c": "InstantTrigger",
+  "Label_c": "Campaign is sent",
+  "AppId_c": {
+    "ID": 2191,
+    "Name": "MailerLiteCopy"
+  },
+  "Description_c": "Triggers the automation when any campaign is sent",
+  "StepDescription_c": "Campaign sent",
+  "Url_c": "",
+  "Method_c": "GET",
+  "IsTestAction_c": false,
+  "IsHidden_c": false,
+  "DelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "DelegateActionLabel_c": "",
+  "ResourceDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "RecordsContainerKey_c": "",
+  "RecordIdentifierKey_c": "",
+  "Tag": null,
+  "HasDynamicFields_c": false,
+  "Entity_c": {
+    "ID": 5,
+    "Name": "Campaign"
+  },
+  "Operation_Type_c": "Record Created",
+  "Webhook_Description_c": "",
+  "KeepAsListKey_c": "",
+  "SupportsWebhookSubscription_c": true,
+  "Webhook_Event_c": "campaign.sent",
+  "Record_NameKey_c": "",
+  "TestRecordDescription_c": "Sent new campaign or resend existing campaign.",
+  "PollingDelegateActionId_c": {
+    "ID": 37947,
+    "Name": "AA34009"
+  },
+  "WebhookUrlPasteLink_c": "",
+  "Order_c": null,
+  "ErrorOnDuplicateEntry_c": false,
+  "CreateDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "UpdateDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "SupportsPagination_c": false,
+  "HasCentralizedWebhook_c": false,
+  "CentralizedWebhookConfig_c": "",
+  "DeprecatedActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "IsSubsequentStepRequired_c": false,
+  "SupportsOutputFieldsFromResponse_c": false,
+  "RecordIdStorage_c": null
+}

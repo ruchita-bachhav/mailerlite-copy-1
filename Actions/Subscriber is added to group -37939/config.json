@@ -1,0 +1,65 @@
+{
+  "ID": 37939,
+  "Name": "AA34001",
+  "Type_c": "InstantTrigger",
+  "Label_c": "Subscriber is added to group",
+  "AppId_c": {
+    "ID": 2191,
+    "Name": "MailerLiteCopy"
+  },
+  "Description_c": "Triggers the automation when a subscriber is added to a group",
+  "StepDescription_c": "Subscriber added to group",
+  "Url_c": "",
+  "Method_c": "GET",
+  "IsTestAction_c": false,
+  "IsHidden_c": false,
+  "DelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "DelegateActionLabel_c": "",
+  "ResourceDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "RecordsContainerKey_c": "",
+  "RecordIdentifierKey_c": "",
+  "Tag": null,
+  "HasDynamicFields_c": false,
+  "Entity_c": {
+    "ID": 1,
+    "Name": "Contact"
+  },
+  "Operation_Type_c": "Record is added to list (T)",
+  "Webhook_Description_c": "",
+  "KeepAsListKey_c": "",
+  "SupportsWebhookSubscription_c": true,
+  "Webhook_Event_c": "subscriber.added_to_group",
+  "Record_NameKey_c": "",
+  "TestRecordDescription_c": "Add any subscriber to any group .",
+  "PollingDelegateActionId_c": {
+    "ID": 37948,
+    "Name": "AA34010"
+  },
+  "WebhookUrlPasteLink_c": "",
+  "Order_c": null,
+  "ErrorOnDuplicateEntry_c": false,
+  "CreateDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "UpdateDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "SupportsPagination_c": false,
+  "HasCentralizedWebhook_c": false,
+  "CentralizedWebhookConfig_c": "",
+  "DeprecatedActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "IsSubsequentStepRequired_c": false,
+  "SupportsOutputFieldsFromResponse_c": false,
+  "RecordIdStorage_c": null
+}

@@ -1,0 +1,65 @@
+{
+  "ID": 37942,
+  "Name": "AA34004",
+  "Type_c": "InstantTrigger",
+  "Label_c": "Subscriber is created",
+  "AppId_c": {
+    "ID": 2191,
+    "Name": "MailerLiteCopy"
+  },
+  "Description_c": "Triggers the automation when a new subscriber is added",
+  "StepDescription_c": "Subscriber  created",
+  "Url_c": "",
+  "Method_c": "GET",
+  "IsTestAction_c": false,
+  "IsHidden_c": false,
+  "DelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "DelegateActionLabel_c": "",
+  "ResourceDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "RecordsContainerKey_c": "",
+  "RecordIdentifierKey_c": "",
+  "Tag": null,
+  "HasDynamicFields_c": false,
+  "Entity_c": {
+    "ID": 1,
+    "Name": "Contact"
+  },
+  "Operation_Type_c": "Record Created",
+  "Webhook_Description_c": "",
+  "KeepAsListKey_c": "",
+  "SupportsWebhookSubscription_c": true,
+  "Webhook_Event_c": "subscriber.created",
+  "Record_NameKey_c": "",
+  "TestRecordDescription_c": "Create a new subscriber .",
+  "PollingDelegateActionId_c": {
+    "ID": 37949,
+    "Name": "AA34011"
+  },
+  "WebhookUrlPasteLink_c": "",
+  "Order_c": null,
+  "ErrorOnDuplicateEntry_c": false,
+  "CreateDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "UpdateDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "SupportsPagination_c": false,
+  "HasCentralizedWebhook_c": false,
+  "CentralizedWebhookConfig_c": "",
+  "DeprecatedActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "IsSubsequentStepRequired_c": false,
+  "SupportsOutputFieldsFromResponse_c": false,
+  "RecordIdStorage_c": null
+}

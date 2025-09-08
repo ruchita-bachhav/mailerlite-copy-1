@@ -1,0 +1,65 @@
+{
+  "ID": 37945,
+  "Name": "AA34007",
+  "Type_c": "InstantTrigger",
+  "Label_c": "Subscriber is unsubscribed",
+  "AppId_c": {
+    "ID": 2191,
+    "Name": "MailerLiteCopy"
+  },
+  "Description_c": "Triggers the automation when a subscriber opts out from further communication",
+  "StepDescription_c": "Subscriber unsubscribed",
+  "Url_c": "",
+  "Method_c": "GET",
+  "IsTestAction_c": false,
+  "IsHidden_c": false,
+  "DelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "DelegateActionLabel_c": "",
+  "ResourceDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "RecordsContainerKey_c": "",
+  "RecordIdentifierKey_c": "",
+  "Tag": null,
+  "HasDynamicFields_c": false,
+  "Entity_c": {
+    "ID": 1,
+    "Name": "Contact"
+  },
+  "Operation_Type_c": "Contact has unsubscribed (T)",
+  "Webhook_Description_c": "",
+  "KeepAsListKey_c": "",
+  "SupportsWebhookSubscription_c": true,
+  "Webhook_Event_c": "subscriber.unsubscribed",
+  "Record_NameKey_c": "",
+  "TestRecordDescription_c": "When any subscriber unsubscribes or you can manually unsubscribe any subscriber .",
+  "PollingDelegateActionId_c": {
+    "ID": 37952,
+    "Name": "AA34014"
+  },
+  "WebhookUrlPasteLink_c": "",
+  "Order_c": null,
+  "ErrorOnDuplicateEntry_c": false,
+  "CreateDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "UpdateDelegateActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "SupportsPagination_c": false,
+  "HasCentralizedWebhook_c": false,
+  "CentralizedWebhookConfig_c": null,
+  "DeprecatedActionId_c": {
+    "ID": 0,
+    "Name": ""
+  },
+  "IsSubsequentStepRequired_c": false,
+  "SupportsOutputFieldsFromResponse_c": false,
+  "RecordIdStorage_c": null
+}
